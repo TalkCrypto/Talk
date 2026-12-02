@@ -77,7 +77,7 @@ deployed contract reports — nothing is hardcoded in the frontend.
 
 The contract has no chain-specific logic: it takes the token address and the treasury address as
 constructor arguments and prices in the native coin. That means the same bytecode deploys on
-Robinhood Chain, Base, Arbitrum or any EVM without changes.
+Elysium, Base, Arbitrum or any EVM without changes.
 
 What changes per chain lives in configuration, never in code:
 
@@ -86,7 +86,7 @@ What changes per chain lives in configuration, never in code:
 
 Scaling plan:
 
-1. **Now — Robinhood Chain.** First curve, first real money, small caps.
+1. **Now — Elysium.** First curve, first real money, small caps.
 2. **Next — Base and Arbitrum.** Same contracts, independent deployments and independent curves.
    A curve is per-chain by nature: liquidity never crosses chains, and pretending otherwise is how
    bridges lose money.

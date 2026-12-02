@@ -517,7 +517,7 @@ function wzSim() {
 
   els.wzSim.innerHTML =
     `<div class="sm-bubble"><div class="who">a stranger</div>` +
-    `Hey — saw your token on pons. Wanted to run something by you.</div>` +
+    `Hey — saw your token launch. Wanted to run something by you.</div>` +
     `<div class="sm-line"><span class="sm-k">pays</span>` +
     `<span class="sm-v">${free ? "nothing" : fmt(amount)}</span></div>` +
     (free ? "" :
@@ -1087,7 +1087,7 @@ function setupDemo() {
   const stamp = () => (t += 3600 + Math.floor(Math.random() * 1200));
   S.all = [
     { id: 1, from: P1, to: ME, paymentId: 7, block: block++, logIndex: 0, tx: "0x1", ts: stamp(),
-      plain: "Hey — saw your token on pons. Interested in next week's launch." },
+      plain: "Hey — saw your token launch. Interested in next week's drop." },
     { id: 2, from: ME, to: P2, paymentId: 0, block: block++, logIndex: 0, tx: "0x2", ts: stamp(),
       plain: "Are we still on for yesterday's thing? Sending the updated deck." },
     { id: 3, from: P2, to: ME, paymentId: 6, block: block++, logIndex: 0, tx: "0x3", ts: stamp(),

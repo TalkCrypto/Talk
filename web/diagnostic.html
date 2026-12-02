@@ -26,16 +26,16 @@ async function run() {
   if (!hasEth) { document.getElementById("report").innerHTML = out.join("<br>"); return; }
 
   let cid = null;
-  try { cid = await ethereum.request({ method: "eth_chainId" }); out.push(fmt({ ok: cid === "0x1237", txt: "2. wallet chain: " + cid + (cid === "0x1237" ? " (Elysium ✓)" : " — NOT Elysium (4663). This is the cause: switch network inside the wallet") })); }
+  try { cid = await ethereum.request({ method: "eth_chainId" }); out.push(fmt({ ok: cid === "0x1863D", txt: "2. wallet chain: " + cid + (cid === "0x1863D" ? " (Elysium ✓)" : " — NOT Elysium (99901). This is the cause: switch network inside the wallet") })); }
   catch (e) { out.push(fmt({ ok: false, txt: "2. eth_chainId failed: " + e.message })); }
 
   try { const acc = await ethereum.request({ method: "eth_accounts" }); out.push(fmt({ ok: acc && acc.length > 0, txt: "3. visible accounts: " + (acc && acc.length ? acc[0] : "none — the wallet is locked or not authorised") })); }
   catch (e) { out.push(fmt({ ok: false, txt: "3. eth_accounts failed: " + e.message })); }
 
-  try { await ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: "0x1237" }] }); out.push(fmt({ ok: true, txt: "4. switch to Elysium: OK" })); }
+  try { await ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: "0x1863D" }] }); out.push(fmt({ ok: true, txt: "4. switch to Elysium: OK" })); }
   catch (e) {
     out.push(fmt({ ok: false, txt: "4. switch failed: code " + e.code + " — '" + (e.message || "") + "'" }));
-    try { await ethereum.request({ method: "wallet_addEthereumChain", params: [{ chainId: "0x1237", chainName: "Elysium", nativeCurrency: { name: "ETH", symbol: "ETH", decimals: 18 }, rpcUrls: ["https://rpc.elysium.kinetiq.xyz"], blockExplorerUrls: ["https://elysium.kinetiq.xyz/explorer"] }] }); out.push(fmt({ ok: true, txt: "5. wallet_addEthereumChain: OK — network added. Go back to the app and connect." })); }
+    try { await ethereum.request({ method: "wallet_addEthereumChain", params: [{ chainId: "0x1863D", chainName: "Elysium", nativeCurrency: { name: "ETH", symbol: "ETH", decimals: 18 }, rpcUrls: ["https://rpc.elysium.kinetiq.xyz"], blockExplorerUrls: ["https://elysium.kinetiq.xyz/explorer"] }] }); out.push(fmt({ ok: true, txt: "5. wallet_addEthereumChain: OK — network added. Go back to the app and connect." })); }
     catch (e2) { out.push(fmt({ ok: false, txt: "5. add failed: code " + e2.code + " — '" + (e2.message || "") + "'" })); }
   }
   document.getElementById("report").innerHTML = out.join("<br>");

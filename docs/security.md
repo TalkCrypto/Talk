@@ -1,7 +1,7 @@
-# Security review — before the Pons launch
+# Security review — before the Ascend launch
 
-Scope: `TalkToken`, `TalkInbox`, `TalkCurve` plus the deployed configuration on Robinhood Chain
-(4663). Reviewed against the source in `contracts/` and the live contracts at
+Scope: `TalkToken`, `TalkInbox`, `TalkCurve` plus the deployed configuration on Elysium
+(99901). Reviewed against the source in `contracts/` and the live contracts at
 `0x3476AFfa…f176` (token) and `0x09CbF9B0…F80a` (inbox).
 
 This is a manual review by the author of the code. It is **not** an external audit, and it does
@@ -80,7 +80,7 @@ transactions in the browser.
 the largest single risk in the project, and it has nothing to do with the contracts.
 
 **Fix:**
-1. Move the unallocated supply to a multisig (Safe) before the Pons launch.
+1. Move the unallocated supply to a multisig (Safe) before the Ascend launch.
 2. Deploy the next inbox with `treasury` pointing at the multisig, not at a personal wallet.
 3. Keep at most an operating float in the hot wallet.
 
