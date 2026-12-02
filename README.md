@@ -8,9 +8,9 @@ The source is private until launch. Once launched, it will be revealed: in full.
 
 | | |
 |---|---|
-| Chain | Robinhood Chain (4663) |
-| $TALK | `0x29a248ebb20570f0730f7f2595b7abf1b9c8f0b2` |
-| Inbox | `0x94afd1714c018e2d193ae5e83e5265cbeb1020a9` |
+| Chain | Elysium (99901) |
+| $TALK | deployed by Ascend at launch |
+| Inbox | deployed after the token |
 | App | https://talkwhitall.com |
 
 ## The policy

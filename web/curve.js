@@ -6,8 +6,8 @@
 
   const CFG = window.TALK_CONFIG || {};
   const CHAIN = Object.assign({
-    id: 4663, name: "Robinhood Chain", rpc: "https://rpc.mainnet.chain.robinhood.com",
-    explorer: "https://robinhoodchain.blockscout.com", nativeSymbol: "ETH"
+    id: 99901, name: "Elysium", rpc: "https://rpc.elysium.kinetiq.xyz",
+    explorer: "https://elysium.kinetiq.xyz/explorer", nativeSymbol: "ETH"
   }, CFG.chain || {});
 
   const LS = {
